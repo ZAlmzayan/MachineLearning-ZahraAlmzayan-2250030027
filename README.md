@@ -9,9 +9,10 @@ Lab exercises and assignments for the Machine Learning course.
 - `ML_LAB02_ZAHRA_2250030027.ipynb` – Lab 2
 - `ML_LAB02_ZAHRA_2250030027.pdf` – Lab 2
 - `Lab3_ML.ipynb` – Lab 3
+- `Lab3_ML.pdf` – Lab 3
 - `Lab4_ML.ipynb` – Lab 4
 - `Lab4_ML.pdf` – Lab 4
-- `WA_Fn-UseC_-Telco-Customer-Churn.csv` – Dataset
+- `WA_Fn-UseC_-Telco-Customer-Churn.csv` – Dataset (used for labs 2-4)
 -  `ARTI308 Lab5.ipynb` – Lab 5
 - `ARTI308 Lab5.pdf` – Lab 5
 - `talabat_enhanced_orders` - Dataset (used for lab 5)
