@@ -13,9 +13,12 @@ Lab exercises and assignments for the Machine Learning course.
 - `Lab4_ML.ipynb` – Lab 4
 - `Lab4_ML.pdf` – Lab 4
 - `WA_Fn-UseC_-Telco-Customer-Churn.csv` – Dataset (used for labs 2-4)
--  `ARTI308 Lab5.ipynb` – Lab 5
+- `ARTI308 Lab5.ipynb` – Lab 5
 - `ARTI308 Lab5.pdf` – Lab 5
-- `talabat_enhanced_orders` - Dataset (used for lab 5)
+- `talabat_enhanced_orders.csv` - Dataset (used for lab 5)
+- `ARTI308_Lab6.ipynb` – Lab 6
+- `ARTI308_Lab6.pdf` – Lab 6
+- `Ecommerce Customers.csv` - Dataset (used for Lab 6)
 - `02_Logistic_Regression_Assignment.ipynb` - Lab 7
 - `Logistic Regression Assignment.pdf` -Lab 7
 - `advertising.csv` - Dataset (used for Lab 7)
