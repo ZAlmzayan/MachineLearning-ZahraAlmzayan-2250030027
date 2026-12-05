@@ -30,6 +30,9 @@ Lab exercises and assignments for the Machine Learning course.
 - `lona_data.csv` - Dataset (used for Lab 9)
 - `02_SVM_Assignment.ipynb` - Lab 10
 - `02_SVM_Assignment.pdf` - Lab 10
+- `02_Credit_Card_Customer_Segmentation_Assignment.ipynb` - Lab 11
+- `02_Credit_Card_Customer_Segmentation_Assignment.pdf` - Lab 11
+- `CC_GENERAL.csv` - Dataset (used for Lab 11)
 ##  Tools
 
 Python, Jupyter Notebook, Pandas
