@@ -5,20 +5,20 @@ Lab exercises and assignments for the Machine Learning course.
 ##  Files
 
 Lab 1
-• ML_Lab1_Zahra_2250030027.ipynb
+• 'ML_Lab1_Zahra_2250030027.ipynb'
 • ML_Lab1_Zahra_2250030027.pdf
 Lab 2
 • ML_LAB02_ZAHRA_2250030027.ipynb
 • ML_LAB02_ZAHRA_2250030027.pdf
-• WA_Fn-UseC_-Telco-Customer-Churn.csv (مستخدم في معامل 2 إلى 4)
+• WA_Fn-UseC_-Telco-Customer-Churn.csv
 Lab 3
 • Lab3_ML.ipynb
 • Lab3_ML.pdf
-• WA_Fn-UseC_-Telco-Customer-Churn.csv (مستخدم في معامل 2 إلى 4)
+• WA_Fn-UseC_-Telco-Customer-Churn.csv 
 Lab 4
 • Lab4_ML.ipynb
 • Lab4_ML.pdf
-• WA_Fn-UseC_-Telco-Customer-Churn.csv (مستخدم في معامل 2 إلى 4)
+• WA_Fn-UseC_-Telco-Customer-Churn.csv
 Lab 5
 • ARTI308 Lab5.ipynb
 • ARTI308 Lab5.pdf
